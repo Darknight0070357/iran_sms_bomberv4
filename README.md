@@ -1,10 +1,15 @@
 # iran_sms_bomberv4
 
+
 #termux
 
-#ترموکس 
+
+#ترموکس
+
 
 #sms_bomber
+
+
 یک اس ام اس  و ایمیل بمبر خیلی قوی
 
 
@@ -15,8 +20,10 @@
 
 
 
-برای نصب در ترموکس 
+برای نصب در ترموکس
+
 ```pkg install python```
+
 
 
 
@@ -24,11 +31,14 @@
 
 
 
+
 ```git clone https://github.com/Darknight0070357/iran_sms_bomberv4.git```
 
 
 
+
 ```python Dark_night0070bomber.py```
+
 
 
 
